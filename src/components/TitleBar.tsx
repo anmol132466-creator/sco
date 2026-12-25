@@ -80,9 +80,10 @@ export const TitleBar: React.FC<TitleBarProps> = ({
         data-tauri-drag-region
         className="flex items-center gap-2.5 pointer-events-none min-w-0"
       >
-        <span
-          className="w-2 h-2 rounded-full flex-shrink-0"
-          style={{ backgroundColor: "var(--accent)" }}
+        <img
+          src="/sco-logo.png"
+          alt="SCO logo"
+          className="sco-brand-logo w-5 h-5 object-contain shrink-0"
         />
         <span
           className="font-semibold tracking-tight text-[13px] whitespace-nowrap"

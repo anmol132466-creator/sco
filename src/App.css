@@ -578,3 +578,14 @@ html[data-material="solid"] .liquid-glass-panel {
 .dark-contrast * {
   color-scheme: dark;
 }
+
+/* Adaptive SCO Logo (white on dark themes, crisp black on light themes) */
+html[data-theme="black"] .sco-brand-logo,
+html[data-theme="dark-gray"] .sco-brand-logo {
+  filter: brightness(0) invert(1);
+}
+
+html[data-theme="light-gray"] .sco-brand-logo,
+html[data-theme="white"] .sco-brand-logo {
+  filter: none;
+}
