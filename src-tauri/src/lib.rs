@@ -3402,6 +3402,9 @@ pub fn run() {
                 }
             }
             if let Some(main_win) = app.get_webview_window("main") {
+                if let Some(icon) = app.default_window_icon() {
+                    let _ = main_win.set_icon(icon.clone());
+                }
                 main_win.on_window_event(|event| {
                     if matches!(event, tauri::WindowEvent::CloseRequested { .. } | tauri::WindowEvent::Destroyed) {
                         restore_timer_resolution();

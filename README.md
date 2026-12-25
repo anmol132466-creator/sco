@@ -65,7 +65,7 @@ Open the gear icon in the title bar to configure local preferences (stored on de
 Grab the latest Windows build from the [**Releases**](https://github.com/anmol132466-creator/sco/releases) page:
 - **NSIS Installer (Recommended):** `SCO_0.1.0_x64-setup.exe`
 - **MSI Installer:** `SCO_0.1.0_x64_en-US.msi`
-- **Portable Binary:** `tauri-app.exe` (renameable to `SCO.exe`)
+- **Portable Binary:** `SCO.exe`
 
 > **Requirements:** Windows 10/11 (x64) with Microsoft Edge WebView2 Runtime (preinstalled on Windows 11).
 
