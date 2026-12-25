@@ -16,6 +16,7 @@
     <img alt="Tauri v2" src="https://img.shields.io/badge/Tauri-v2-24C8DB?style=flat-square" />
     <img alt="React 19" src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square" />
     <img alt="Offline First" src="https://img.shields.io/badge/mode-100%25%20offline-10b981?style=flat-square" />
+    <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" />
   </p>
 </div>
 
@@ -103,3 +104,13 @@ npm run tauri build
 - **Desktop Shell:** Tauri v2 (Rust), `window-vibrancy`, `sysinfo`, `wmi`, `windows` crate
 - **Frontend:** React 19, TypeScript, Vite 8, Tailwind CSS v4, Lucide Icons
 - **Storage:** Local-only (`localStorage` + `%APPDATA%\ApexPulse\hud_config.json`)
+
+---
+
+## Contributing
+
+Contributions, bug reports, and feature ideas are welcome! Feel free to open an issue or submit a pull request on [GitHub](https://github.com/anmol132466-creator/sco).
+
+## License
+
+This project is open source and licensed under the [MIT License](LICENSE).
